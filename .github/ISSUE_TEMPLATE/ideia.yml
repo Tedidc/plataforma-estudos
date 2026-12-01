@@ -1,0 +1,25 @@
+name: Sugerir uma ideia
+description: Uma função nova ou uma melhoria
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problema
+    attributes:
+      label: Que problema isso resolve?
+      description: Ex.: "Quando estudo pelo celular, eu queria..."
+    validations:
+      required: true
+  - type: textarea
+    id: ideia
+    attributes:
+      label: Como você imagina?
+    validations:
+      required: true
+  - type: dropdown
+    id: ajudar
+    attributes:
+      label: Quer fazer você mesmo?
+      options:
+        - Sim, quero tentar
+        - Talvez, com ajuda
+        - Não, só a ideia

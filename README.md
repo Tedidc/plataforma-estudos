@@ -11,8 +11,25 @@ de erros e revisão espaçada.
 
 **Demonstração:** https://tedidc.github.io/plataforma-estudos/ (com o concurso de exemplo).
 
+![Demonstração: questão comentada, aula, painel e simulado](docs/img/demo.gif)
+
 > Este repositório traz **só a estrutura**. O concurso, as questões, os resumos e as
 > aulas em `dados/` são **fictícios**, escritos só para mostrar o formato.
+
+## Telas
+
+| Questão comentada | Aula completa |
+| --- | --- |
+| ![Questão comentada com o porquê de cada alternativa](docs/img/questoes.png) | ![Aula com explicação do zero, aprofundamento e flashcards](docs/img/aula.png) |
+| **Simulado com cronômetro** | **Painel** |
+| ![Simulado com cronômetro, quadro de questões e marcar para revisar](docs/img/simulado.png) | ![Painel com contagem regressiva e aproveitamento por disciplina](docs/img/painel.png) |
+
+<img src="docs/img/celular.png" alt="O app no celular" width="260" align="right">
+
+No celular o menu vira uma coluna de ícones e tudo continua funcionando sem internet
+depois da primeira visita.
+
+<br clear="right">
 
 ## O que tem
 
@@ -82,6 +99,23 @@ Tema com `fora do edital` fica escondido, a não ser que a pessoa escolha ver.
 **Sincronização entre aparelhos (opcional):** se a página for publicada como
 Artifact do Claude, o progresso sincroniza pelo banco do Artifact. Fora dele,
 fica só no aparelho.
+
+## Contribuir
+
+Toda ajuda é bem-vinda, de quem programa ou não: código, questões de exemplo,
+correção de texto, ideias. Comece pelo [guia de contribuição](CONTRIBUTING.md) e
+pelas tarefas marcadas como
+[good first issue](https://github.com/Tedidc/plataforma-estudos/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22),
+pensadas para quem nunca contribuiu num projeto aberto.
+
+## In English
+
+A single-file, offline-first study app for Brazilian public-service exams
+(*concursos públicos*). The exam syllabus becomes a checklist, each topic gets a
+summary, a full lesson and flashcards, and commented questions feed a timed mock
+exam, a mistakes notebook and spaced review. Content lives in plain JS files in
+`dados/`, separate from the code, so anyone can plug in their own exam. The UI is in
+Portuguese; contributions in English are welcome.
 
 ## Licença
 

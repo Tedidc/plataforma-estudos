@@ -1,0 +1,28 @@
+name: Relatar um erro
+description: Algo não funciona como deveria
+labels: ["bug"]
+body:
+  - type: textarea
+    id: o-que
+    attributes:
+      label: O que aconteceu?
+      description: Conte o que você fez e o que apareceu. Print ajuda muito.
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: O que você esperava?
+    validations:
+      required: true
+  - type: input
+    id: onde
+    attributes:
+      label: Onde?
+      description: Navegador e aparelho (ex.: Chrome no Android, Edge no Windows), e se foi pela demonstração ou rodando na sua máquina.
+  - type: textarea
+    id: console
+    attributes:
+      label: Erro no console (opcional)
+      description: No computador, aperte F12, abra a aba Console e cole aqui o que estiver em vermelho.
+      render: text
