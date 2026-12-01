@@ -9,6 +9,8 @@ de erros e revisão espaçada.
 - O progresso fica salvo no próprio aparelho (`localStorage`).
 - O conteúdo fica separado do código, em `dados/*.js`.
 
+**Demonstração:** https://tedidc.github.io/plataforma-estudos/ (com o concurso de exemplo).
+
 > Este repositório traz **só a estrutura**. O concurso, as questões, os resumos e as
 > aulas em `dados/` são **fictícios**, escritos só para mostrar o formato.
 
@@ -60,6 +62,9 @@ sintaxe). O `preparar_app.py` desenha os ícones com o Pillow: `pip install pill
 python montar.py          # gera estudo.html com o concurso de exemplo
 python preparar_app.py    # gera a pasta app/ pronta para publicar
 ```
+
+Neste repositório, cada envio para a branch `main` faz isso sozinho e publica o
+resultado no GitHub Pages (veja `.github/workflows/pages.yml`).
 
 ## Usar com o seu concurso
 

@@ -1,0 +1,47 @@
+# Monta o app com o concurso de exemplo e publica no GitHub Pages
+# a cada envio para a branch main (ou manualmente, pela aba Actions).
+name: Publicar demonstração
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Instalar o Pillow (ícones do app)
+        run: pip install pillow
+
+      - name: Montar o app com o concurso de exemplo
+        run: |
+          python montar.py
+          python preparar_app.py
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: app
+
+      - id: deploy
+        uses: actions/deploy-pages@v4

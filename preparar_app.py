@@ -35,7 +35,9 @@ def faz_icones():
     from PIL import Image, ImageDraw, ImageFont
 
     def fonte(tam):
-        for c in (r'C:\Windows\Fonts\segoeuib.ttf', r'C:\Windows\Fonts\arialbd.ttf'):
+        for c in (r'C:\Windows\Fonts\segoeuib.ttf', r'C:\Windows\Fonts\arialbd.ttf',
+                  '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf',
+                  '/System/Library/Fonts/Supplemental/Arial Bold.ttf'):
             if os.path.exists(c):
                 return ImageFont.truetype(c, tam)
         return ImageFont.load_default()
