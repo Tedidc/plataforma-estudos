@@ -19,7 +19,7 @@ body:
     id: onde
     attributes:
       label: Onde?
-      description: Navegador e aparelho (ex.: Chrome no Android, Edge no Windows), e se foi pela demonstração ou rodando na sua máquina.
+      description: "Navegador e aparelho (ex.: Chrome no Android, Edge no Windows), e se foi pela demonstração ou rodando na sua máquina."
   - type: textarea
     id: console
     attributes:

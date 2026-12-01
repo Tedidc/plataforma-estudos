@@ -6,7 +6,7 @@ body:
     id: problema
     attributes:
       label: Que problema isso resolve?
-      description: Ex.: "Quando estudo pelo celular, eu queria..."
+      description: 'Ex.: "Quando estudo pelo celular, eu queria..."'
     validations:
       required: true
   - type: textarea
